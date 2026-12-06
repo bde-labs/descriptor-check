@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "descriptor-check"
+version = "0.1.0"
+description = "Offline checker for Bitcoin output descriptor syntax, BIP 380 checksums, key expressions, and tr() rules."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+keywords = ["bitcoin", "descriptors", "bip380", "bip386", "checksum", "taproot", "linter", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Security :: Cryptography",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+descriptor-check = "descriptor_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/descriptor-check"
+Repository = "https://github.com/bde-labs/descriptor-check"
+Issues = "https://github.com/bde-labs/descriptor-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["descriptor_check*"]
